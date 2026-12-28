@@ -19,9 +19,3 @@ h1 {
   line-height: 1.3;
   text-wrap: balance;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  canvas {
-    display: none;
-  }
-}
