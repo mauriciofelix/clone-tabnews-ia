@@ -15,11 +15,12 @@ export default async function Home() {
   return (
     <main>
       <Confete />
-      <h1>
+      <h1>Em Construção</h1>
+      <p>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
         com valor concreto.
-      </h1>
+      </p>
       {total > 0 && (
         <p>
           <strong>{total.toLocaleString("pt-BR")}</strong> conteúdos publicados
