@@ -19,7 +19,3 @@ test("GET /api/v1/status retorna a data atual e os dados do banco", async () => 
   });
   expect(Date.parse(corpo.updated_at)).toBeGreaterThanOrEqual(inicio);
 });
-
-test("GET /api/v1/status responde", async () => {
-  await fetch(`${inject("url")}/api/v1/status`);
-});
