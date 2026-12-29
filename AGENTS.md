@@ -20,6 +20,6 @@ O projeto acompanha as aulas do curso: siga a ordem delas e não adiante funcion
 
 ## Convenções
 
-- Escreva a solução mais simples possível, com o mínimo de código necessário.
+- Siga o que a aula pede por completo, sem cortar nem acrescentar.
 - Siga as convenções modernas do Next.js.
 - Textos do site e mensagens de commit em português do Brasil.
