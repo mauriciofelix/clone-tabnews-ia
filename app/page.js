@@ -20,9 +20,8 @@ async function TotalDeConteudos() {
   if (!total) return null;
 
   return (
-    <p>
-      <strong>{total.toLocaleString("pt-BR")}</strong> conteúdos publicados no
-      TabNews
+    <p className="contador">
+      <strong>{total.toLocaleString("pt-BR")}</strong> conteúdos já publicados
     </p>
   );
 }
@@ -37,13 +36,13 @@ export default function Home() {
       <p>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
-        com valor concreto.
+        com valor concreto
       </p>
       <Suspense>
         <TotalDeConteudos />
       </Suspense>
       <a className="botao" href="https://www.tabnews.com.br">
-        Acessar o site oficial
+        Visitar o TabNews
       </a>
     </main>
   );

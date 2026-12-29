@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState, useSyncExternalStore } from "react";
 
+// Depois desse tempo, as últimas peças caem e o confete sai da página.
 const DURACAO = 8000;
 const MENOS_MOVIMENTO = "(prefers-reduced-motion: reduce)";
 
@@ -31,6 +32,7 @@ function acompanharMovimento(atualizar) {
 }
 
 export default function Confetti() {
+  const [caindo, setCaindo] = useState(true);
   const [terminou, setTerminou] = useState(false);
   const largura = useSyncExternalStore(
     acompanharJanela,
@@ -50,7 +52,7 @@ export default function Confetti() {
   );
 
   useEffect(() => {
-    const temporizador = setTimeout(() => setTerminou(true), DURACAO);
+    const temporizador = setTimeout(() => setCaindo(false), DURACAO);
     return () => clearTimeout(temporizador);
   }, []);
 
@@ -60,8 +62,9 @@ export default function Confetti() {
     <ReactConfetti
       width={largura}
       height={altura}
-      numberOfPieces={200}
-      recycle={false}
+      numberOfPieces={400}
+      recycle={caindo}
+      onConfettiComplete={() => setTerminou(true)}
     />
   );
 }
