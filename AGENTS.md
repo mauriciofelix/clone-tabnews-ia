@@ -23,3 +23,9 @@ O projeto acompanha as aulas do curso: siga a ordem delas e não adiante funcion
 - Siga o que a aula pede por completo, sem cortar nem acrescentar.
 - Siga as convenções modernas do Next.js.
 - Textos do site e mensagens de commit em português do Brasil.
+
+## Testes
+
+- Toda rota precisa de um teste E2E, que acessa o servidor e o banco de verdade, sem mocks.
+- `npm test` sobe o Postgres no Docker, faz o build e roda os testes de `tests/`.
+- O `tests/global-setup.js` carrega o `.env.development`, espera o Postgres responder, sobe o servidor de produção em uma porta livre e o desliga no fim. Os testes recebem o endereço dele com `inject("url")`.
