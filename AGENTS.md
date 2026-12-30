@@ -24,6 +24,12 @@ O projeto acompanha as aulas do curso: siga a ordem delas e não adiante funcion
 - Siga as convenções modernas do Next.js.
 - Textos do site e mensagens de commit em português do Brasil.
 
+## Fluxo de trabalho (GitHub Flow)
+
+- Nunca faça commit direto na `main`. Antes de começar, atualize a `main` (`git checkout main && git pull`) e crie uma branch nova a partir dela.
+- Faça os commits na branch, dê push e abra um Pull Request para a `main`.
+- Depois do merge, apague a branch remota e a local, e volte para a `main` atualizada.
+
 ## Testes
 
 - Toda rota precisa de um teste E2E, que acessa o servidor e o banco de verdade, sem mocks.
