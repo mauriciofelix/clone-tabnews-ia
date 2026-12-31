@@ -1,7 +1,5 @@
 import { query } from "@/infra/database";
 
-const variavelNaoUsada = "erro de propósito";
-
 export async function GET() {
   const { rows } = await query(`
     SELECT

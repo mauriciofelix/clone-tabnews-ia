@@ -1,6 +1,4 @@
-import { expect, inject, test, vi } from "vitest";
-
-vi.mock("pg");
+import { expect, inject, test } from "vitest";
 
 test("GET /api/v1/status retorna a data atual e os dados do banco", async () => {
   const inicio = Date.now();
