@@ -14,3 +14,12 @@ test("um endereço que não existe retorna 404", async () => {
 
   expect(resposta.status).toBe(404);
 });
+
+test("tem um expect que nunca é executado", async () => {
+  const response = await fetch(baseUrl);
+  const statusesNaoEsperados = [];
+
+  statusesNaoEsperados.forEach((status) => {
+    expect(response.status).toBe(status);
+  });
+});
