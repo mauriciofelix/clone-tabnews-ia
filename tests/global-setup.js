@@ -46,7 +46,7 @@ export default async function setup({ provide }) {
     );
   });
 
-  provide("url", url);
+  provide("baseUrl", url);
 
   return async () => {
     if (servidor.exitCode !== null) return;

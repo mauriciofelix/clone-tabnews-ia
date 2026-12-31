@@ -2,7 +2,7 @@ import { expect, inject, test } from "vitest";
 
 test("GET /api/v1/status retorna a data atual e os dados do banco", async () => {
   const inicio = Date.now();
-  const resposta = await fetch(`${inject("url")}/api/v1/status`);
+  const resposta = await fetch(`${inject("baseUrl")}/api/v1/status`);
 
   expect(resposta.status).toBe(200);
 
