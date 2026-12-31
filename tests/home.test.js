@@ -1,16 +1,16 @@
 import { expect, inject, test } from "vitest";
 
-const url = inject("url");
+const baseUrl = inject("baseUrl");
 
 test('a home retorna 200 e mostra "Em Construção"', async () => {
-  const resposta = await fetch(url);
+  const resposta = await fetch(baseUrl);
 
   expect(resposta.status).toBe(200);
   expect(await resposta.text()).toContain("Em Construção");
 });
 
 test("um endereço que não existe retorna 404", async () => {
-  const resposta = await fetch(`${url}/endereco-que-nao-existe`);
+  const resposta = await fetch(`${baseUrl}/endereco-que-nao-existe`);
 
   expect(resposta.status).toBe(404);
 });
